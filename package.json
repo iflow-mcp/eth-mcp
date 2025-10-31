@@ -1,8 +1,11 @@
 {
-  "name": "eth-mcp",
+  "name": "@iflow-mcp/eth-mcp",
   "version": "1.0.0",
   "description": "an mcp to interact with the evm",
   "main": "index.js",
+  "bin": {
+    "eth-mcp": "./index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },

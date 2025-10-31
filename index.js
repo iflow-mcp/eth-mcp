@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 const axios = require('axios');
 const { McpServer } = require('@modelcontextprotocol/sdk/server/mcp.js');
 const { StdioServerTransport } = require('@modelcontextprotocol/sdk/server/stdio.js');
